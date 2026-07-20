@@ -3,7 +3,7 @@ module github.com/orbit-online/mdns-svc
 go 1.25.8
 
 require (
-	github.com/alecthomas/kong v1.15.0
+	github.com/alecthomas/kong v1.16.0
 	github.com/pion/mdns/v2 v2.1.0
 	golang.org/x/net v0.48.0
 )
